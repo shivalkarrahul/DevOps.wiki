@@ -2,4 +2,4 @@ EC2 (Elastic Compute Cloud ) is part of the “Compute” service in AWS (Amazon
 
 The user can rent a VM and pay as per the usage.
 
-To see the complete version of this document uploaded by me on  https://www.howtoforge.com/, [https://www.howtoforge.com/how-to-create-an-ec2-instance-on-aws/](click here)
+To see the complete version of this document uploaded by me on  https://www.howtoforge.com/, click on the link: https://www.howtoforge.com/how-to-create-an-ec2-instance-on-aws/
