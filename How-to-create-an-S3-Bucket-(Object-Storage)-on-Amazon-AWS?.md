@@ -1,3 +1,0 @@
-S3 (Simple Storage Service) falls under “Storage” service in AWS (Amazon Web Services). In simple words, S3 is nothing but an object storage where you can store your objects (Files, Videos, Images, Documents, and any-type-of-file). We can restrict the access to files as per our requirements. We can keep multiple versions of the file if needed. We can have access to our data whenever and wherever needed having access to the Internet at the lowest possible cost
-
-To see the complete version of this document uploaded by me on  https://www.howtoforge.com/, click on the link: https://www.howtoforge.com/how-to-create-an-s3-bucket-object-storage-on-amazon-aws/ 
